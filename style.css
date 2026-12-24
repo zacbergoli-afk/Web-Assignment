@@ -1,0 +1,309 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+:root {
+    --primary-color: #8b4565;
+    --secondary-color: #f5e8ee;
+    --accent-color: #d6a6b8;
+    --text-color: #333333;
+    --background-color: #ffffff;
+    --heading-font: 'Poppins', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+h1, h2, h3 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+h2 {
+    font-size: 1.7rem;
+}
+
+header {
+    background-color: var(--secondary-color);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--primary-color);
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #633047;
+    outline: 2px solid white;
+}
+
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+section {
+    margin-bottom: 2.5rem;
+    padding: 1.5rem;
+}
+
+section img {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.images img{
+ width: 500px;
+ height: 500px;
+ margin: 15px;
+}
+
+
+main ul {
+    padding-left: 1.5rem;
+}
+
+main li {
+    margin-bottom: 0.5rem;
+}
+
+
+a {
+    color: var(--primary-color);
+}
+
+main a:hover,
+main a:focus {
+    color: #633047;
+}
+
+
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+footer a {
+    color: white;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 0.8rem;
+    text-align: left;
+}
+
+th {
+    background-color: var(--secondary-color);
+}
+
+
+form {
+    max-width: 600px;
+    margin: 1rem auto;
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+input, select, textarea, button {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 0.4rem;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+input, select, textarea {
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover,
+button:focus {
+    background-color: #633047;
+}
+
+
+.featured-products {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.product-card {
+    padding: 1rem;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+@media (min-width: 768px) {
+
+    nav ul {
+        flex-direction: row;
+    }
+
+    .featured-products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+
+    .featured-products {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+
+@media (max-width: 582px) {
+    body {
+        font-size: 0.95rem;
+    }
+    header {
+        padding: 1.5rem 0.8rem;
+    }
+    h1 {
+        font-size: 1.7rem;
+    }
+    h2 {
+        font-size: 1.4rem;
+    }
+     main {
+        padding: 1rem 0.7rem;
+    }
+     section {
+        padding: 1rem 0.5rem;
+        margin-bottom: 1.5rem;
+    }
+      nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.8rem;
+    }
+    nav a {
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+.featured-products {
+        grid-template-columns: 1fr;
+    }
+ .product-card {
+        width: 100%;
+        padding: 0.8rem;
+    }
+    img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+    table {
+        font-size: 0.85rem;
+    }
+    th, td {
+        padding: 0.5rem;
+    }
+     input, select, textarea, button {
+        font-size: 1rem;
+        padding: 0.7rem;
+    }
+    footer {
+        padding: 1rem;
+    }
+}
+
+
